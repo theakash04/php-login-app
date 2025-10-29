@@ -42,16 +42,17 @@ services:
     volumes:
       - ./src:/var/www/html
 
-  phpmyadmin:
-    image: phpmyadmin/phpmyadmin
-    container_name: login_phpmyadmin
-    restart: unless-stopped
-    environment:
-      PMA_HOST: db
-      PMA_USER: ${MYSQL_USER}
-      PMA_PASSWORD: ${MYSQL_PASSWORD}
-    ports:
-      - "8081:80"
+  # needed for me not necessary
+  # phpmyadmin:
+  #   image: phpmyadmin/phpmyadmin
+  #   container_name: login_phpmyadmin
+  #   restart: unless-stopped
+  #   environment:
+  #     PMA_HOST: db
+  #     PMA_USER: ${MYSQL_USER}
+  #     PMA_PASSWORD: ${MYSQL_PASSWORD}
+  #   ports:
+  #     - "8081:80"
 
 volumes:
   db_data:

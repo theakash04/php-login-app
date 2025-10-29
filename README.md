@@ -2,6 +2,20 @@
 
 A simple PHP login system with multiple **themes** and **demo users**.
 
+### use the page on
+`http://localhost:8080`
+
+## How to use 
+
+```bash
+# start the container with db and seed data
+Docker compose up --build -d
+
+# to stop the containers
+docker compose down
+```
+
+
 ## Demo Login Users
 See password of demo user from `seed.sql` in `db` dir and use any of those to login
 
